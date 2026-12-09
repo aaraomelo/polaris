@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": { "test": "vitest run", "tipos": "tsc --noEmit" },
-  "dependencies": { "@polaris/engine": "workspace:*", "@polaris/schema": "workspace:*", "playwright-core": "^1.49.1" },
+  "dependencies": { "@polaris/engine": "workspace:*", "@polaris/schema": "workspace:*", "playwright-core": "^1.65.2" },
   "devDependencies": { "@types/node": "^26.6.6", "typescript": "^7.0.2", "vitest": "^5.1.0" }
 }
